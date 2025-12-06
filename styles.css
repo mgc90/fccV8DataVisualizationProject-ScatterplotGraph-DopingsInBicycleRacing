@@ -1,0 +1,42 @@
+body {
+      font-family: Arial, Helvetica, sans-serif;
+      padding: 24px;
+      background: #f7f7f7;
+    }
+
+    #container {
+      width: 60rem;
+      background: white;
+      margin: 30px auto;
+      border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+
+    #title {
+      text-align: center;
+      font-size: 30px;
+      padding-top: 18px;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    svg {
+      display: block;
+      margin: 0 auto;
+    }
+
+    #tooltip {
+      position: absolute;
+      
+      padding: 8px 10px;
+      background: rgba(0,0,0,0.8);
+      color: white;
+      border-radius: 4px;
+      font-size: 13px;
+      line-height: 1.2;
+      opacity: 0;
+     
+      white-space: nowrap;
+    }
